@@ -1,6 +1,6 @@
 "use server";
 
-import { ID,  Query } from "node-appwrite";
+import { ID, InputFile, Query } from "node-appwrite";
 
 import {
   BUCKET_ID,
@@ -14,10 +14,10 @@ import {
 } from "../appwrite.config";
 import { parseStringify } from "../utils";
 
-// CREATE APPWRITE USER
+
 export const createUser = async (user: CreateUserParams) => {
   try {
-    // Create new user -> https://appwrite.io/docs/references/1.5.x/server-nodejs/users#create
+   
     const newuser = await users.create(
       ID.unique(),
       user.email,
