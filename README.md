@@ -6,9 +6,9 @@ A healthcare patient-management app: patients register and book appointments, an
 
 | | |
 |---|---|
-| **Type** | University computer science project |
-| **Built** | February – March 2025 |
-| **Based on** | The [JavaScript Mastery healthcare tutorial](https://youtu.be/lEflo_sc82g) by Adrian Hajdin |
+| Type | University computer science project |
+| Built | February – March 2025 |
+| Based on | The [JavaScript Mastery healthcare tutorial](https://youtu.be/lEflo_sc82g) by Adrian Hajdin |
 
 ## Versions
 
